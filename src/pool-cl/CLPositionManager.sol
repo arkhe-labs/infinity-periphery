@@ -73,7 +73,7 @@ contract CLPositionManager is
     )
         BaseActionsRouter(_vault)
         Permit2Forwarder(_permit2)
-        ERC721Permit("Pancakeswap Infinity Positions NFT", "PCS-INFINITY-POSM")
+        ERC721Permit("Osige Liquidity Position", "OLP")
         CLNotifier(_unsubscribeGasLimit)
         NativeWrapper(_weth9)
     {
